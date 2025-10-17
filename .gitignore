@@ -1,0 +1,6 @@
+__pycache__/
+activate.bat
+activate.ps1
+venv/
+env/
+*.pyc
